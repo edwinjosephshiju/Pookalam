@@ -1,0 +1,8 @@
+{
+    "name": "Pookalam",
+    "port": 8080,
+    "entry": "server.js",
+    "app_type": "static_cf",
+    "github_repo": "",
+    "gh_pages_deployed": false
+}
